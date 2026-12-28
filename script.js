@@ -276,7 +276,7 @@ $("#words_hide-btn").click(function () {
   $("#words_hide-btn").css("display", "none");
 });
 
-parent.postMessage(document.body.offsetHeight + "px", "*");
+parent.postMessage(document.querySelector(".game").offsetHeight + "px", "*");
 
 window.addEventListener("message", function (event) {
   if (event.data.username) {
