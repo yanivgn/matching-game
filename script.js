@@ -41,6 +41,7 @@ if (game_type == "audio") {
 
 if (game_type == "image") {
   $(".instructions").text("התאימו את התמונות לטקסט בערבית ");
+  $("#picture_credits").css("display", "inline-block");
 }
 
 //pick random indexes:

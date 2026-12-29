@@ -643,18 +643,18 @@ html.embedded .popup {
 }
 
 /* Picture cards: the whole card is the picture, at any card width. */
-html.embedded .card:has(img[src^="http"]) {
+html.embedded .card:has(img[src^="media/pictures/"]) {
     padding: 0 !important;
 }
 
-html.embedded .card img[src^="http"] {
+html.embedded .card img[src^="media/pictures/"] {
     width: 100% !important;
     height: 100%;
     object-fit: cover;
 }
 
 @media (max-height: 760px) {
-    html.embedded .card:has(img[src^="http"]) {
+    html.embedded .card:has(img[src^="media/pictures/"]) {
         height: 84px !important;
     }
 }
