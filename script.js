@@ -41,6 +41,7 @@ if (game_type == "audio") {
 
 if (game_type == "image") {
   $(".instructions").text("התאימו את התמונות לטקסט בערבית ");
+  $("#picture_credits").css("display", "inline-block");
 }
 
 //pick random indexes:
@@ -276,7 +277,7 @@ $("#words_hide-btn").click(function () {
   $("#words_hide-btn").css("display", "none");
 });
 
-parent.postMessage(document.body.offsetHeight + "px", "*");
+parent.postMessage(document.querySelector(".game").offsetHeight + "px", "*");
 
 window.addEventListener("message", function (event) {
   if (event.data.username) {
